@@ -1,7 +1,7 @@
 - [首页](https://github.com/Pigeon-Developer/pigeon-oj/wiki)
 - 关于项目
   - [LICENSE](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#1%E8%AE%B8%E5%8F%AF%E8%AF%81)
-  - [开发团队](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E5%BC%80%E5%8F%91%E5%9B%A2%E9%98%9F)
+  - [开发团队](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#3%E6%9C%AC%E9%A1%B9%E7%9B%AE%E7%9A%84%E4%BC%98%E5%8A%BF)
   - [更新日志](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#4%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
   - 鸣谢
 - 安装文档
