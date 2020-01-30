@@ -9,11 +9,12 @@
   - 网页图形化安装
   - 代码升级
   - 安装中常见问题
+- 开发者帮助
+  - [任务与结果的数据类型](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E4%BB%BB%E5%8A%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
 - 其他帮助
   - Markdown语法帮助
   - 数学公式渲染帮助
   - 特殊评判的帮助(如SPJ)
-  - [任务与结果的数据类型](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E4%BB%BB%E5%8A%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
   - [常见问答](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#6%E5%B8%B8%E8%A7%81%E9%97%AE%E7%AD%94)
   - [Issues](https://github.com/Pigeon-Developer/pigeon-oj/issues)
 - 联系我们
