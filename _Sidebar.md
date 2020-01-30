@@ -1,6 +1,18 @@
 - [首页](https://github.com/Pigeon-Developer/pigeon-oj/wiki)
-- [开发团队](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E5%BC%80%E5%8F%91%E5%9B%A2%E9%98%9F)
+- 关于项目
+  - [LICENSE](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#1%E8%AE%B8%E5%8F%AF%E8%AF%81)
+  - [开发团队](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E5%BC%80%E5%8F%91%E5%9B%A2%E9%98%9F)
+  - [更新日志](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#4%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
+  - 鸣谢
 - 安装文档
+  - 脚本快速安装
+  - 网页可视化安装
+  - 安装中常见问题
 - 其他帮助
+  - Markdown语法帮助
+  - 数学公式渲染帮助
+  - 特殊评判的帮助(如SPJ)
   - [任务与结果的数据类型](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E4%BB%BB%E5%8A%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
+  - [常见问答](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#6%E5%B8%B8%E8%A7%81%E9%97%AE%E7%AD%94)
   - [Issues](https://github.com/Pigeon-Developer/pigeon-oj/issues)
+- 联系我们
