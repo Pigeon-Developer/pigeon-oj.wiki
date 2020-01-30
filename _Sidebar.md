@@ -1,0 +1,5 @@
+- [首页](https://github.com/Pigeon-Developer/pigeon-oj/wiki)
+- [开发团队](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E5%BC%80%E5%8F%91%E5%9B%A2%E9%98%9F)
+- 安装文档
+- 其他帮助
+  - [任务与结果的数据类型](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E4%BB%BB%E5%8A%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
