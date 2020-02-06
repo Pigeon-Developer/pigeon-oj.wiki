@@ -4,11 +4,12 @@
   - [开发团队](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#3%E6%9C%AC%E9%A1%B9%E7%9B%AE%E7%9A%84%E4%BC%98%E5%8A%BF)
   - [更新日志](https://github.com/Pigeon-Developer/pigeon-oj/blob/master/README.md#4%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
   - 鸣谢
-- 安装文档
-  - 脚本快速安装
-  - 网页图形化安装
+- [安装文档](https://github.com/Pigeon-Developer/PigeonOnlineJudgeDeploy#%E5%AE%89%E8%A3%85%E6%96%B9%E6%B3%95)
+  - [正常安装](https://github.com/Pigeon-Developer/PigeonOnlineJudgeDeploy#%E7%9B%AE%E5%BD%95)
+  - [脚本安装](https://github.com/Pigeon-Developer/PigeonOnlineJudgeDeploy/tree/master/sh)
+  - GUI安装
   - 代码升级
-  - 安装中常见问题
+  - [安装中常见问题](https://github.com/Pigeon-Developer/PigeonOnlineJudgeDeploy#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - 开发者帮助
   - [任务与结果的数据类型](https://github.com/Pigeon-Developer/pigeon-oj/wiki/%E4%BB%BB%E5%8A%A1%E4%B8%8E%E7%BB%93%E6%9E%9C%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
 - 其他帮助
